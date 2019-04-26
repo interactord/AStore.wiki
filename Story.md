@@ -1,0 +1,5 @@
+- [Achetecture] MVC
+- [Swift-lint] 코드 스타일
+- [-] Autolayout
+- [-] JSON Api Network
+- [SD WebImage] 이미지 다운로드
